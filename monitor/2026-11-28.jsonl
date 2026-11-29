@@ -263,3 +263,5 @@
 {"at": "2026-11-29T01:49:49.142891+00:00", "kind": "injury_change", "first_seen": "2026-11-29T01:49:49.110590+00:00", "ref": "raw/2026-11-29/014949_nba_injuries_espn_b945fb02.json.gz", "team": "Cleveland Cavaliers", "player": "Nae'Qwan Tomlin", "status": "removed", "prev_status": "Out", "espn_date": "2026-11-17T22:18Z"}
 {"at": "2026-11-29T01:57:18.861404+00:00", "kind": "kalshi_trades", "markets": 270, "skipped_for_job_budget": 0}
 {"at": "2026-11-29T01:57:18.861538+00:00", "kind": "done", "reason": "finished", "credits": 9, "remaining": 15607}
+{"at": "2026-11-29T02:01:07.687320+00:00", "kind": "games", "n": 0, "events": [], "ref": "raw/2026-11-29/020107_basketball_nba_events_3f091563.json.gz"}
+{"at": "2026-11-29T02:01:07.687377+00:00", "kind": "done", "reason": "no games"}
