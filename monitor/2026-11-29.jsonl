@@ -269,3 +269,5 @@
 {"at": "2026-11-30T02:04:16.437789+00:00", "kind": "k1_quotes", "n": 195, "eligible": 55, "file": "data/k1/quotes/2026-11-29.jsonl", "decision_at": "2026-11-30T01:43:42.958877+00:00"}
 {"at": "2026-11-30T02:25:20.651142+00:00", "kind": "kalshi_trades", "markets": 197, "skipped_for_job_budget": 0}
 {"at": "2026-11-30T02:25:20.651248+00:00", "kind": "done", "reason": "finished", "credits": 1, "remaining": 15588}
+{"at": "2026-11-30T02:29:46.714817+00:00", "kind": "games", "n": 0, "events": [], "ref": "raw/2026-11-30/022946_basketball_nba_events_765d1a69.json.gz"}
+{"at": "2026-11-30T02:29:46.714868+00:00", "kind": "done", "reason": "no games"}
