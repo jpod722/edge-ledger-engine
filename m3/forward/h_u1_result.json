@@ -1,0 +1,15 @@
+{
+ "roi_model_unders": -0.03487518355359766,
+ "roi_blind_unders": -0.021940722695899313,
+ "diff": -0.012934460857698345,
+ "lb95_one_sided": -0.03572850581327438,
+ "pass": false,
+ "diagnostics": {
+  "players": 245,
+  "games": 204,
+  "dates": 30,
+  "diff_excl_best_date": -0.01567119854430597,
+  "best_date": "2026-10-31"
+ },
+ "evaluated_on": "2026-11-30"
+}
