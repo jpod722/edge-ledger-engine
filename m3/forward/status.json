@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T18:27:19.201121-05:00",
- "captured_dk_props": 4008,
+ "generated_at": "2026-11-30T22:31:42.223874-05:00",
+ "captured_dk_props": 4014,
  "eligible": 2534,
  "exclusions": {
-  "captured_after_decision": 944,
+  "captured_after_decision": 950,
   "prior_games_3_lt_5": 162,
   "prior_games_2_lt_5": 132,
   "stale_quote": 114,
