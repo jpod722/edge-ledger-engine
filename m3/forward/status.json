@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:35:31.010045-05:00",
+ "generated_at": "2026-12-02T12:07:29.412636-05:00",
  "captured_dk_props": 4131,
  "eligible": 2640,
  "exclusions": {
@@ -12,9 +12,9 @@
   "prior_games_1_lt_5": 8,
   "projected_minutes_lt_12": 1
  },
- "settled_eligible": 2463,
- "model_under_picks_settled": 1362,
- "pick_dates": 30,
+ "settled_eligible": 2568,
+ "model_under_picks_settled": 1416,
+ "pick_dates": 31,
  "minimums": {
   "picks": 150,
   "dates": 30
@@ -35,13 +35,34 @@
   "evaluated_on": "2026-11-30"
  },
  "kx": {
-  "eligible_settled": 1743,
-  "picks_settled": 899,
-  "pick_dates": 29,
+  "eligible_settled": 1808,
+  "picks_settled": 933,
+  "pick_dates": 30,
   "exclusions": {
    "kx_no_ladder": 701,
    "kx_stale": 79
   },
-  "result": null
+  "result": {
+   "roi_model_unders": -0.01607193298148262,
+   "roi_blind_unders": -0.020180075586150033,
+   "diff": 0.004108142604667412,
+   "lb95_one_sided": -0.03048024271100361,
+   "pass": false,
+   "diagnostics": {
+    "players": 204,
+    "games": 158,
+    "dates": 30,
+    "diff_excl_best_date": -0.00696306578643683,
+    "best_date": "2026-10-31"
+   },
+   "track_b_liquidity_proxy": {
+    "share_depth_lt_10": 0.16184351554126475,
+    "median_spread": 0.010000000000000009,
+    "roi_depth_ge_10_only": -0.029899453589270673,
+    "overlap_with_dk_picks": 0.9496248660235799,
+    "note": "top-of-book only; not a full executable simulation"
+   },
+   "evaluated_on": "2026-12-01"
+  }
  }
 }

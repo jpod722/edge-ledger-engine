@@ -1,0 +1,22 @@
+{
+ "roi_model_unders": -0.01607193298148262,
+ "roi_blind_unders": -0.020180075586150033,
+ "diff": 0.004108142604667412,
+ "lb95_one_sided": -0.03048024271100361,
+ "pass": false,
+ "diagnostics": {
+  "players": 204,
+  "games": 158,
+  "dates": 30,
+  "diff_excl_best_date": -0.00696306578643683,
+  "best_date": "2026-10-31"
+ },
+ "track_b_liquidity_proxy": {
+  "share_depth_lt_10": 0.16184351554126475,
+  "median_spread": 0.010000000000000009,
+  "roi_depth_ge_10_only": -0.029899453589270673,
+  "overlap_with_dk_picks": 0.9496248660235799,
+  "note": "top-of-book only; not a full executable simulation"
+ },
+ "evaluated_on": "2026-12-01"
+}
