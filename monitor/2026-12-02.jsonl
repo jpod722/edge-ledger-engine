@@ -264,3 +264,5 @@
 {"at": "2026-12-03T03:36:13.678339+00:00", "kind": "official_report", "first_seen": "2026-12-03T03:36:13.244937+00:00", "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_10_30PM.pdf", "ref": "raw/2026-12-03/033613_nba_injury_report_pdf_920c54c2.json.gz"}
 {"at": "2026-12-03T04:05:39.922350+00:00", "kind": "kalshi_trades", "markets": 602, "skipped_for_job_budget": 0}
 {"at": "2026-12-03T04:05:39.922495+00:00", "kind": "done", "reason": "finished", "credits": 11, "remaining": 19955}
+{"at": "2026-12-03T04:09:20.222988+00:00", "kind": "games", "n": 0, "events": [], "ref": "raw/2026-12-03/040920_basketball_nba_events_35844fb1.json.gz"}
+{"at": "2026-12-03T04:09:20.223020+00:00", "kind": "done", "reason": "no games"}
