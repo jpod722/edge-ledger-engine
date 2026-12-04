@@ -1,0 +1,4 @@
+{"at": "2026-12-04T10:47:56.668217+00:00", "kind": "games", "n": 2, "events": [{"id": "9a5909940102f54ed4492ad19236373b", "home": "Atlanta Hawks", "away": "Philadelphia 76ers", "commence_time": "2026-12-05T00:10:00Z"}, {"id": "efc7c7c4a8de1f77ebb8ecd5d7282038", "home": "Dallas Mavericks", "away": "San Antonio Spurs", "commence_time": "2026-12-05T02:40:00Z"}], "ref": "raw/2026-12-04/104756_basketball_nba_events_9ac5d860.json.gz"}
+{"at": "2026-12-04T10:47:57.637000+00:00", "kind": "box_ingest", "season": "2026-27", "games_added": 3, "through": "2026-12-03"}
+{"at": "2026-12-04T15:52:57.947870+00:00", "kind": "relay", "why": "before_decision", "ok": true, "detail": null, "decision": "2026-12-04T17:30:00-05:00"}
+{"at": "2026-12-04T15:52:57.947943+00:00", "kind": "done", "reason": "relayed", "first_tip": "2026-12-05T00:10:00+00:00"}
