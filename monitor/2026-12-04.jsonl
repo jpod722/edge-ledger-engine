@@ -171,3 +171,5 @@
 {"at": "2026-12-05T02:55:11.200879+00:00", "kind": "done", "reason": "finished", "credits": 2, "remaining": 19945}
 {"at": "2026-12-05T02:59:25.674540+00:00", "kind": "games", "n": 0, "events": [], "ref": "raw/2026-12-05/025925_basketball_nba_events_dcae9d50.json.gz"}
 {"at": "2026-12-05T02:59:25.674591+00:00", "kind": "done", "reason": "no games"}
+{"at": "2026-12-05T03:04:29.476695+00:00", "kind": "games", "n": 0, "events": [], "ref": "raw/2026-12-05/030429_basketball_nba_events_dcae9d50.json.gz"}
+{"at": "2026-12-05T03:04:29.476733+00:00", "kind": "done", "reason": "no games"}
