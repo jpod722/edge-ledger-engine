@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T22:38:01.058637-05:00",
+ "generated_at": "2026-12-06T09:37:21.578971-05:00",
  "captured_dk_props": 4386,
  "eligible": 2878,
  "exclusions": {
@@ -12,9 +12,9 @@
   "prior_games_1_lt_5": 8,
   "projected_minutes_lt_12": 1
  },
- "settled_eligible": 2774,
- "model_under_picks_settled": 1514,
- "pick_dates": 34,
+ "settled_eligible": 2801,
+ "model_under_picks_settled": 1525,
+ "pick_dates": 35,
  "minimums": {
   "picks": 150,
   "dates": 30
@@ -35,9 +35,9 @@
   "evaluated_on": "2026-11-30"
  },
  "kx": {
-  "eligible_settled": 1955,
-  "picks_settled": 999,
-  "pick_dates": 33,
+  "eligible_settled": 1969,
+  "picks_settled": 1002,
+  "pick_dates": 34,
   "exclusions": {
    "kx_no_ladder": 760,
    "kx_stale": 95
