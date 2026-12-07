@@ -195,3 +195,21 @@
 {"at": "2026-12-07T01:21:35.237096+00:00", "kind": "relay", "why": "pending_closes", "ok": true, "detail": null}
 {"at": "2026-12-07T01:31:24.911534+00:00", "kind": "kalshi_trades", "markets": 373, "skipped_for_job_budget": 0}
 {"at": "2026-12-07T01:31:24.911699+00:00", "kind": "done", "reason": "finished", "credits": 12, "remaining": 19928}
+{"at": "2026-12-07T01:36:16.214608+00:00", "kind": "games", "n": 1, "events": [{"id": "c7bd9abc529347daa96b4268f0fa8c77", "home": "Denver Nuggets", "away": "Sacramento Kings", "commence_time": "2026-12-07T02:10:00Z"}], "ref": "raw/2026-12-07/013616_basketball_nba_events_426a5ec8.json.gz"}
+{"at": "2026-12-07T01:36:16.839485+00:00", "kind": "box_ingest", "season": "2026-27", "games_added": 0, "through": "2026-12-05"}
+{"at": "2026-12-07T01:36:17.951619+00:00", "kind": "official_report", "first_seen": "2026-12-07T01:36:17.138082+00:00", "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_08_30PM.pdf", "ref": "raw/2026-12-07/013617_nba_injury_report_pdf_3df9c0fc.json.gz"}
+{"at": "2026-12-07T01:36:19.557151+00:00", "kind": "kalshi_snapshot", "markets": 205}
+{"at": "2026-12-07T01:46:21.756494+00:00", "kind": "official_report", "first_seen": "2026-12-07T01:46:20.942148+00:00", "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_08_45PM.pdf", "ref": "raw/2026-12-07/014621_nba_injury_report_pdf_1f61f9df.json.gz"}
+{"at": "2026-12-07T01:47:21.887399+00:00", "kind": "injury_change", "first_seen": "2026-12-07T01:47:21.757117+00:00", "ref": "raw/2026-12-07/014721_nba_injuries_espn_cbcf34c5.json.gz", "team": "Los Angeles Lakers", "player": "Luka Doncic", "status": "Day-To-Day", "prev_status": null, "espn_date": "2026-12-07T01:44Z"}
+{"at": "2026-12-07T01:56:23.562226+00:00", "kind": "kalshi_snapshot", "markets": 144}
+{"at": "2026-12-07T02:02:24.563058+00:00", "kind": "injury_change", "first_seen": "2026-12-07T02:02:24.482085+00:00", "ref": "raw/2026-12-07/020224_nba_injuries_espn_e2a41554.json.gz", "team": "Los Angeles Lakers", "player": "Luka Doncic", "status": "Day-To-Day", "prev_status": null, "espn_date": "2026-12-07T01:46Z"}
+{"at": "2026-12-07T02:02:24.563121+00:00", "kind": "injury_change", "first_seen": "2026-12-07T02:02:24.482085+00:00", "ref": "raw/2026-12-07/020224_nba_injuries_espn_e2a41554.json.gz", "team": "Los Angeles Lakers", "player": "Luka Doncic", "status": "removed", "prev_status": "Day-To-Day", "espn_date": "2026-12-07T01:44Z"}
+{"at": "2026-12-07T02:02:25.433822+00:00", "kind": "official_report", "first_seen": "2026-12-07T02:02:24.482085+00:00", "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_09_00PM.pdf", "ref": "raw/2026-12-07/020225_nba_injury_report_pdf_146b9142.json.gz"}
+{"at": "2026-12-07T02:04:05.672899+00:00", "kind": "poll", "event_id": "c7bd9abc529347daa96b4268f0fa8c77", "reason": "close", "retrieved_at": "2026-12-07T02:04:05.672077+00:00", "ref": "raw/2026-12-07/020405_basketball_nba_event_c7bd9abc_5efac82c.json.gz", "minutes_to_tip": 5.91}
+{"at": "2026-12-07T02:04:11.329175+00:00", "kind": "forecasts", "n": 24, "eligible": 17, "file": "data/m1/forecasts/2026-12-06.jsonl", "frozen_at": "2026-10-19T16:44:17.515518Z"}
+{"at": "2026-12-07T02:04:14.369254+00:00", "kind": "k1_quotes", "n": 205, "eligible": 40, "file": "data/k1/quotes/2026-12-06.jsonl", "decision_at": "2026-12-07T01:36:19.557130+00:00"}
+{"at": "2026-12-07T02:16:36.200593+00:00", "kind": "kalshi_snapshot", "markets": 133}
+{"at": "2026-12-07T02:17:36.261247+00:00", "kind": "injury_change", "first_seen": "2026-12-07T02:17:36.201252+00:00", "ref": "raw/2026-12-07/021736_nba_injuries_espn_6508613e.json.gz", "team": "Los Angeles Lakers", "player": "Luka Doncic", "status": "removed", "prev_status": "Day-To-Day", "espn_date": "2026-12-07T01:46Z"}
+{"at": "2026-12-07T02:18:36.854480+00:00", "kind": "official_report", "first_seen": "2026-12-07T02:18:36.261814+00:00", "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_09_15PM.pdf", "ref": "raw/2026-12-07/021836_nba_injury_report_pdf_59e507b8.json.gz"}
+{"at": "2026-12-07T02:25:37.865008+00:00", "kind": "kalshi_trades", "markets": 208, "skipped_for_job_budget": 0}
+{"at": "2026-12-07T02:25:37.865168+00:00", "kind": "done", "reason": "finished", "credits": 1, "remaining": 19927}
