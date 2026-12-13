@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T16:38:35.685535-05:00",
- "captured_dk_props": 4771,
- "eligible": 3228,
+ "generated_at": "2026-12-12T22:09:28.990251-05:00",
+ "captured_dk_props": 4875,
+ "eligible": 3319,
  "exclusions": {
-  "captured_after_decision": 1002,
+  "captured_after_decision": 1015,
   "prior_games_3_lt_5": 163,
   "prior_games_2_lt_5": 134,
   "stale_quote": 114,
@@ -39,7 +39,7 @@
   "picks_settled": 1094,
   "pick_dates": 39,
   "exclusions": {
-   "kx_no_ladder": 867,
+   "kx_no_ladder": 908,
    "kx_stale": 95
   },
   "result": {
