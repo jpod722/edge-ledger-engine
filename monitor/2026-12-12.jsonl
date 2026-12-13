@@ -281,3 +281,5 @@
 {"at": "2026-12-13T02:55:20.825149+00:00", "kind": "relay", "why": "pending_closes", "ok": true, "detail": null}
 {"at": "2026-12-13T03:06:42.747426+00:00", "kind": "kalshi_trades", "markets": 444, "skipped_for_job_budget": 0}
 {"at": "2026-12-13T03:06:42.747619+00:00", "kind": "done", "reason": "finished", "credits": 14, "remaining": 19872}
+{"at": "2026-12-13T03:11:12.446519+00:00", "kind": "games", "n": 0, "events": [], "ref": "raw/2026-12-13/031112_basketball_nba_events_56263a07.json.gz"}
+{"at": "2026-12-13T03:11:12.446577+00:00", "kind": "done", "reason": "no games"}
