@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-13T05:11:39.760085+00:00",
+ "generated_at": "2026-12-14T04:22:14.091432+00:00",
  "paper_only": true,
  "health": {
   "monitor_last_night": {
-   "date": "2026-12-12",
-   "games": 8,
-   "polls": 15,
-   "injury_changes": 128,
-   "kalshi_snapshots": 32,
+   "date": "2026-12-13",
+   "games": 6,
+   "polls": 12,
+   "injury_changes": 150,
+   "kalshi_snapshots": 36,
    "finished": true
   },
   "status": "green",
   "problems": [],
   "errors": {},
-  "injury_archive_snapshots_24h": 1029
+  "injury_archive_snapshots_24h": 1137
  },
  "credits": {
-  "remaining": 19872,
-  "used_last_7_days": 69,
+  "remaining": 19808,
+  "used_last_7_days": 119,
   "floor": 9000,
   "reset": "Nov 18"
  },
@@ -25,10 +25,10 @@
   "gate_a": {
    "title": "Does the points model beat the market?",
    "state": "collecting",
-   "logged": 11410,
-   "eligible": 7506,
-   "resolved": 7187,
-   "game_dates": 41,
+   "logged": 11576,
+   "eligible": 7640,
+   "resolved": 7371,
+   "game_dates": 42,
    "need_forecasts": 500,
    "need_game_dates": 100,
    "complete": false,
@@ -37,33 +37,33 @@
   "k1": {
    "title": "Do Kalshi resting orders beat Kalshi's close?",
    "state": "fail",
-   "rungs_logged": 22727,
-   "fills": 1692,
-   "fill_dates": 42,
+   "rungs_logged": 23036,
+   "fills": 1700,
+   "fill_dates": 43,
    "need_fills": 300,
    "need_dates": 40,
    "complete": true,
    "results": {
     "m1_1_clv_cents": {
-     "mean": -0.457,
-     "lo": -1.02,
-     "hi": 0.077
+     "mean": -0.475,
+     "lo": -1.023,
+     "hi": 0.044
     },
     "missing_close": 741,
     "m1_1_minus_naive_per_date_dollars": {
-     "mean": -1.84601,
-     "lo": -3.52433,
-     "hi": -0.320357
+     "mean": -1.679907,
+     "lo": -3.367073,
+     "hi": -0.230843
     },
     "m1_clv": {
-     "mean": -0.001736,
-     "lo": -0.007622,
-     "hi": 0.003533
+     "mean": -0.001745,
+     "lo": -0.007283,
+     "hi": 0.003674
     },
     "naive_clv": {
-     "mean": 0.003639,
-     "lo": -0.002854,
-     "hi": 0.009191
+     "mean": 0.003036,
+     "lo": -0.003495,
+     "hi": 0.00856
     },
     "pass": false
    }
@@ -71,7 +71,7 @@
   "n1": {
    "title": "Are books slow after injury news?",
    "state": "collecting",
-   "injury_changes": 4146,
+   "injury_changes": 4296,
    "reaction_polls": 154,
    "note": "collecting; the analysis plan is written and frozen before any of this data is analysed"
   }
