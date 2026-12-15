@@ -2,3 +2,7 @@
 {"at": "2026-12-15T10:59:55.446968+00:00", "kind": "box_ingest", "season": "2026-27", "games_added": 11, "through": "2026-12-14"}
 {"at": "2026-12-15T16:04:51.793795+00:00", "kind": "relay", "why": "before_decision", "ok": true, "detail": null, "decision": "2026-12-15T17:30:00-05:00"}
 {"at": "2026-12-15T16:04:51.793877+00:00", "kind": "done", "reason": "relayed", "first_tip": "2026-12-16T01:11:00+00:00"}
+{"at": "2026-12-15T16:10:31.910828+00:00", "kind": "games", "n": 2, "events": [{"id": "e57194a2289b9f9bbc6466242a468a0b", "home": "Cleveland Cavaliers", "away": "San Antonio Spurs", "commence_time": "2026-12-16T01:11:00Z"}, {"id": "bade1318616ed803656414ff90a37fb5", "home": "Portland Trail Blazers", "away": "Denver Nuggets", "commence_time": "2026-12-16T04:10:00Z"}], "ref": "raw/2026-12-15/161031_basketball_nba_events_09039298.json.gz"}
+{"at": "2026-12-15T16:10:32.358911+00:00", "kind": "box_ingest", "season": "2026-27", "games_added": 0, "through": "2026-12-14"}
+{"at": "2026-12-15T17:55:01.302263+00:00", "kind": "relay", "why": "before_decision", "ok": true, "detail": null, "decision": "2026-12-15T17:30:00-05:00"}
+{"at": "2026-12-15T17:55:01.302339+00:00", "kind": "done", "reason": "relayed", "first_tip": "2026-12-16T01:11:00+00:00"}
