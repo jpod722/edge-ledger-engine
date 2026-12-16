@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:56:49.884679-05:00",
+ "generated_at": "2026-12-16T12:07:10.257425-05:00",
  "captured_dk_props": 5139,
  "eligible": 3535,
  "exclusions": {
@@ -12,8 +12,8 @@
   "prior_games_1_lt_5": 9,
   "projected_minutes_lt_12": 2
  },
- "settled_eligible": 3435,
- "model_under_picks_settled": 1798,
+ "settled_eligible": 3448,
+ "model_under_picks_settled": 1806,
  "pick_dates": 44,
  "minimums": {
   "picks": 150,
