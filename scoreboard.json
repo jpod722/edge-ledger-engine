@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-16T06:29:33.998222+00:00",
+ "generated_at": "2026-12-16T21:41:06.085519+00:00",
  "paper_only": true,
  "health": {
   "monitor_last_night": {
-   "date": "2026-12-15",
-   "games": 2,
-   "polls": 4,
-   "injury_changes": 120,
-   "kalshi_snapshots": 31,
+   "date": "2026-12-16",
+   "games": 13,
+   "polls": 0,
+   "injury_changes": 0,
+   "kalshi_snapshots": 0,
    "finished": true
   },
   "status": "green",
   "problems": [],
   "errors": {},
-  "injury_archive_snapshots_24h": 1008
+  "injury_archive_snapshots_24h": 609
  },
  "credits": {
   "remaining": 19782,
@@ -27,8 +27,8 @@
    "state": "collecting",
    "logged": 12074,
    "eligible": 8043,
-   "resolved": 7839,
-   "game_dates": 44,
+   "resolved": 7904,
+   "game_dates": 45,
    "need_forecasts": 500,
    "need_game_dates": 100,
    "complete": false,
