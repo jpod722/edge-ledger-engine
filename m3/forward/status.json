@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16T12:58:23.642087-05:00",
- "captured_dk_props": 5139,
- "eligible": 3535,
+ "generated_at": "2026-12-16T18:35:15.741019-05:00",
+ "captured_dk_props": 5314,
+ "eligible": 3708,
  "exclusions": {
   "captured_after_decision": 1057,
   "prior_games_3_lt_5": 163,
-  "prior_games_2_lt_5": 134,
+  "prior_games_2_lt_5": 135,
   "stale_quote": 114,
   "prior_games_4_lt_5": 103,
-  "prior_games_0_lt_5": 22,
+  "prior_games_0_lt_5": 23,
   "prior_games_1_lt_5": 9,
   "projected_minutes_lt_12": 2
  },
@@ -39,7 +39,7 @@
   "picks_settled": 1187,
   "pick_dates": 43,
   "exclusions": {
-   "kx_no_ladder": 974,
+   "kx_no_ladder": 996,
    "kx_stale": 102
   },
   "result": {
