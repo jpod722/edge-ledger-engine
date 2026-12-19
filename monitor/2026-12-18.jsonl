@@ -290,3 +290,5 @@
 {"at": "2026-12-19T01:11:42.053954+00:00", "kind": "injury_change", "first_seen": "2026-12-19T01:11:41.999419+00:00", "ref": "raw/2026-12-19/011142_nba_injuries_espn_34695834.json.gz", "team": "Oklahoma City Thunder", "player": "Ajay Mitchell", "status": "Day-To-Day", "prev_status": null, "espn_date": "2026-12-19T01:06Z"}
 {"at": "2026-12-19T01:36:20.612622+00:00", "kind": "kalshi_trades", "markets": 631, "skipped_for_job_budget": 0}
 {"at": "2026-12-19T01:36:20.612761+00:00", "kind": "done", "reason": "finished", "credits": 12, "remaining": 19726}
+{"at": "2026-12-19T01:42:29.529083+00:00", "kind": "games", "n": 0, "events": [], "ref": "raw/2026-12-19/014229_basketball_nba_events_ab5fe59f.json.gz"}
+{"at": "2026-12-19T01:42:29.529117+00:00", "kind": "done", "reason": "no games"}
