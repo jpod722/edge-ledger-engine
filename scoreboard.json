@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:34:55.101062+00:00",
+ "generated_at": "2026-12-20T17:43:34.491131+00:00",
  "paper_only": true,
  "health": {
   "monitor_last_night": {
@@ -10,16 +10,19 @@
    "kalshi_snapshots": 21,
    "finished": true
   },
-  "status": "green",
-  "problems": [],
+  "status": "red",
+  "problems": [
+   "no monitor activity for 40 h",
+   "injury archive idle 24 h"
+  ],
   "errors": {
    "fetch_error": 20
   },
-  "injury_archive_snapshots_24h": 695
+  "injury_archive_snapshots_24h": 0
  },
  "credits": {
   "remaining": 19726,
-  "used_last_7_days": 161,
+  "used_last_7_days": 94,
   "floor": 9000,
   "reset": "Nov 18"
  },
