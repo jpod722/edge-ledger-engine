@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:43:34.491131+00:00",
+ "generated_at": "2026-12-21T21:39:23.428310+00:00",
  "paper_only": true,
  "health": {
   "monitor_last_night": {
@@ -12,7 +12,7 @@
   },
   "status": "red",
   "problems": [
-   "no monitor activity for 40 h",
+   "no monitor activity for 68 h",
    "injury archive idle 24 h"
   ],
   "errors": {
@@ -22,7 +22,7 @@
  },
  "credits": {
   "remaining": 19726,
-  "used_last_7_days": 94,
+  "used_last_7_days": 82,
   "floor": 9000,
   "reset": "Nov 18"
  },
