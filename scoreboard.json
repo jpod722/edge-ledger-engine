@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:01:34.962465+00:00",
+ "generated_at": "2026-12-27T18:28:21.920205+00:00",
  "paper_only": true,
  "health": {
   "monitor_last_night": {
@@ -12,7 +12,7 @@
   },
   "status": "red",
   "problems": [
-   "no monitor activity for 184 h",
+   "no monitor activity for 209 h",
    "injury archive idle 24 h"
   ],
   "errors": {
